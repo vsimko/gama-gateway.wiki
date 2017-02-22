@@ -5,9 +5,9 @@ It is impossible for everybody to be familiar with all URI conventions and names
 ## URI
 Each statement stored in the repository consists of 3 parts: *subject*, *predicate*, *object*.
 
-Each statement provides an information about the relationship between resources or literal values. A resource is always identified by a world-wide unique identifier called URI.
+Each statement provides an information about the relationship between resources or literal values. A resource is always identified by URI -- a world-wide unique identifier.
 
-Example: `http://gama-gateway.eu/schema/Work` is a unique identifier of the Work class from the GAMA Metadata Schema.
+**Example:** `http://gama-gateway.eu/schema/Work` is a unique identifier of the Work class from the GAMA Metadata Schema.
 
 ## Namespace
 Namespaces is a mechanism which simplifies the usage of URIs.
@@ -32,8 +32,7 @@ In other words, Base URI allows for grouping statements and easy manipulation.
 
 # List of namespaces
 
-----------------------------------------------------------------------------------
-## `http://gama-gateway.eu/schema/`
+### `http://gama-gateway.eu/schema/`
 The namespace is used for all resources that are part of the GAMA Metadata Schema i.e. properties, classes and also some specific function of the RDF repository. For more information see the generated documentation at http://research.ciant.cz/gama/schemadoc/
 
 *Examples:*
@@ -42,18 +41,12 @@ The namespace is used for all resources that are part of the GAMA Metadata Schem
  * `http://gama-gateway.eu/schema/dateIntervalBegin` function in the SPARQL
 
 
-----------------------------------------------------------------------------------
-## `http://gama-gateway.eu/cache/`
+### `http://gama-gateway.eu/cache/`
 This namespace is used within the ontology which defines the caching properties. The GAMA Metadata Schema described in the Deliverable 2.3 has further been extended on the basis of the new caching mechanism designed by CIANT. The main goal is to enhance the overall query performance of GAMA portal.
 
 *Example:*
  * `http://gama-gateway.eu/cahe/fulltext_works` property
 
-----------------------------------------------------------------------------------
-## `http://gama-gateway.eu/schema/WorkType/`
-
-
-----------------------------------------------------------------------------------
-## `http://gama-gateway.eu/schema/Genre/`
-
-... and more to come
+### Other namespaces
+* `http://gama-gateway.eu/schema/WorkType/` (to be documented)
+* `http://gama-gateway.eu/schema/Genre/` (to be documented)
